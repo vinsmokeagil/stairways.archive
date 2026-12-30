@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout — STAIRWAYS</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">stairways</div>
+
+        <nav class="navigation">
+            <a href="index.html">HOME</a>
+            <a href="cart.html">SHOPPING BAG</a>
+        </nav>
+    </header>
+
+    <main class="cart-page">
+
+        <h1>CHECKOUT</h1>
+
+        <div id="checkout-items"></div>
+
+<div class="customer-form">
+
+    <h2>CUSTOMER INFORMATION</h2>
+
+    <label for="customer-name">FULL NAME</label>
+    <input type="text" id="customer-name" placeholder="Your full name">
+
+    <label for="customer-phone">WHATSAPP NUMBER</label>
+    <input type="tel" id="customer-phone" placeholder="08xxxxxxxxxx">
+
+    <label for="customer-address">DELIVERY ADDRESS</label>
+    <textarea id="customer-address" placeholder="Your complete address"></textarea>
+
+</div>
+
+        <div id="checkout-total">
+            <h2>TOTAL: Rp 0</h2>
+        </div>
+
+<button id="place-order" class="add-cart" type="button">
+    PLACE ORDER
+</button>
+
+
+    </main>
+
+    <script src="checkout.js"></script>
+
+</body>
+</html>
